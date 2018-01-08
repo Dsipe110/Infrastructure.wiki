@@ -9,7 +9,7 @@
 | Windows Deployment Documents | Linux Deployment Documents | MySQL Deployment and Troubleshooting Documents |
 | [[ Windows Server 2008 R2 ]] | [[ Ubuntu 12.04 LTS ]] | [[ MySQL 5.5 Master:Slave ]] |
 | [[ Windows Server 2012 R2 ]] | [[ Ubuntu 14.04 LTS ]] | [[ Percona XtraDB Cluster 5.7 ]] |
-| [[  ]] | [[ Partition Encryption (/sdb)]] | [[ MySQL 5.5 Master:Slave /w Datadir ]] |
+| [[ Window Webserver 2008 R2 ]] | [[ Partition Encryption (/sdb)]] | [[ MySQL 5.5 Master:Slave /w Datadir ]] |
 
 | Ruby-on-Rails         | HAProxy              | Redis |
 |---------------------------|---------------------------|-----------------------------|
