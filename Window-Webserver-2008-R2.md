@@ -100,4 +100,4 @@ Search > Windows Update
 ![](https://redtail-github.s3.amazonaws.com/wiki-images/features_webserver_2008_r2.jpg)
 
 ## Edit Server's Password Complexity
-https://redtail-github.s3.amazonaws.com/wiki-images/password_complexity_requirements_webserver_2008_r2.jpg
+![](https://redtail-github.s3.amazonaws.com/wiki-images/password_complexity_requirements_webserver_2008_r2.jpg)
