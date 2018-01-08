@@ -99,5 +99,5 @@ Search > Windows Update
 ## Configure Features
 ![](https://redtail-github.s3.amazonaws.com/wiki-images/features_webserver_2008_r2.jpg)
 
-## Edit Server's Password Complexity
+## Disable Server's Password Complexity and Set Maximun Password Age = 0
 ![](https://redtail-github.s3.amazonaws.com/wiki-images/password_complexity_requirements_webserver_2008_r2.jpg)
